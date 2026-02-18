@@ -1,6 +1,6 @@
 #*Peut-on avoir maitrise de soi?*#
 
-[!image](
+![](images/foto.jpg)
 
 ## Sara Slaoui Andaloussi ##
 
